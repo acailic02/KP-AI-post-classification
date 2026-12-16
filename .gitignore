@@ -1,0 +1,14 @@
+# Kredencijali
+.env
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Podaci iz baze
+data/
+
+# IDE
+.idea/
+.vscode/

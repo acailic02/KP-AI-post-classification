@@ -1,0 +1,11 @@
+# PyTorch se instalira posebno (videti README)
+tokenizers
+pandas
+pyarrow
+numpy
+scikit-learn
+matplotlib
+jupyter
+sqlalchemy
+pymysql
+python-dotenv
